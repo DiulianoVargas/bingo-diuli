@@ -1,1 +1,1 @@
-# bingo-diuli
+# bingo-diulia
