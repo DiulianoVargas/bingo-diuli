@@ -1,0 +1,16 @@
+{
+  "name": "bingo-diuli",
+  "version": "1.0.0",
+  "description": "Bot de Discord de bingo com as frases que a Diuli fala no dia a dia.",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "deploy": "node src/deploy-commands.js"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "discord.js": "^14.16.3",
+    "dotenv": "^16.4.5"
+  }
+}
